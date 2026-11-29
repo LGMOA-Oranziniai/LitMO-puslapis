@@ -1,7 +1,6 @@
 ---
 import DefaultLayout from '@layouts/DefaultLayout.astro'
 import Hero from '@components/Hero.astro'
-import ExternalLink from '@components/ExternalLink.astro'
 import SponsorGroup from '@components/SponsorGroup.astro'
 
 import SAM from '@assets/images/sponsors/sponsor_SAM.png'
@@ -24,8 +23,6 @@ import grandspa from '@assets/images/sponsors/sponsor_grandspa.png'
 import mashie from '@assets/images/sponsors/sponsor_mashie.png'
 import odile from '@assets/images/sponsors/sponsor_odile.png'
 import vrc from '@assets/images/sponsors/sponsor_vrc.png'
-
-
 
 const sponsorsList = [
   { href: 'https://sam.lrv.lt/lt/', img: SAM, alt: 'Lietuvos respublikos sveikatos apsaugos ministerija', tier: 'Renginį globoja' },
@@ -50,27 +47,30 @@ const sponsorsList = [
   { href: 'https://olimpiados.lt/straipsniai/prasideda-20-asis-biologu-sandraugos-sezonas', img: biosa, alt: 'Biosa - Biologų sandrauga', tier: 'Informaciniai partneriai' },
 ]
 ---
+
 <DefaultLayout title="Pradžia">
   <Hero />
   <section class="my-24">
     <div class="container">
-      <h2 class="mb-12 text-6xl">Dalyvavimas</h2>
+      <!--<h2 class="mb-12 text-6xl">Dalyvavimas</h2>-->
       <p class="mb-6 text-2xl">
-        Lietuvos moksleivių medicinos olimpiada (LitMO) – medicinos žinių patikrinimo konkursas, skirtas suburti gabiausius Lietuvos moksleivius, skatinti jų akademinį tobulėjimą, domėjimąsi biomedicinos mokslais, padėti apsispręsti dėl studijų krypties, didinti visuomenės sveikatos raštingumą.
+        Lietuvos moksleivių medicinos olimpiada (LitMO) – medicinos žinių patikrinimo konkursas, skirtas suburti
+        gabiausius Lietuvos moksleivius, skatinti jų akademinį tobulėjimą, domėjimąsi biomedicinos mokslais, padėti
+        apsispręsti dėl studijų krypties, didinti visuomenės sveikatos raštingumą.
       </p>
       <p class="mb-6 text-2xl">
-        Šiemet, atsižvelgę į praėjusių metų patirtį, I etapo užduočių sprendimą vykdysime iš užduočių sprendimo centrų - Lietuvos mokyklų, kurios geraširdiškai sutiko bendradarbiauti ir priimti I etapo dalyvius spalio 23 d. 70 geriausiai pasirodžiusių dalyvių kviesime į II etapą, kuris vyks Druskininkuose lapkričio 25-27 d.
+        Ačiū visiems dalyvavusiems tiek I, tiek II etapuose! Lauksime susitikimo su jumis kitais metais! O kiti tada
+        galite peržiūrėti praėjusių metų <a
+          href="https://drive.google.com/drive/folders/1sbQkfHwiDkCc66IbVUOxjWPYc_shg0xg">užduotis ir atsakymus</a
+        >, ar savanorių sukurtą šių metų <a href="https://www.youtube.com/watch?v=46_MG9KoxTA"
+          >„Paklausnio“ vaizdo įrašą.</a
+        >
       </p>
-      <p class="mb-6 text-2xl">
-        <ExternalLink href="https://forms.gle/P42BBCWX1U2HuFiM9">Registracijos forma čia!</ExternalLink>
-      </p>
-      <p class="text-2xl">
-        Kilus klausimams rašykite į litmo@olimpiados.lt
-      </p>
+      <p class="text-2xl">Jei norit su mumis susisiekti, rašykite į litmo@olimpiados.lt</p>
     </div>
     <section class="my-24">
       <SponsorGroup sponsors={sponsorsList} />
-      <div class="my-8 container">
+      <div class="container my-8">
         <p class="text-2xl">
           Lietuvos moksleivių medicinos olimpiados organizavimas reikalauja finansinių bei kitų resursų ir išteklių, tad
           ieškome partnerių, kurie galėtų prisidėti prie šio renginio paramos.
